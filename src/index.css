@@ -1,0 +1,24 @@
+/* src/index.css */
+/* Reset global — remove margens e paddings padrão do navegador */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0f0f1a;
+  overflow-x: hidden;
+}
+
+/* Remove o outline azul feio dos botões quando clicados */
+button:focus {
+  outline: none;
+}
+
+/* Efeito hover nos botões primários */
+button:hover {
+  transform: scale(1.02);
+  opacity: 0.95;
+}
